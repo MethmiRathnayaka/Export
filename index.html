@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ceylora Spices — exploring the rich heritage of Sri Lankan cinnamon and black pepper.">
+  <title>Ceylora Spices | Sri Lankan Spices</title>
+  <style>
+    :root {
+      --forest: #173d32;
+      --deep: #102b25;
+      --gold: #c89b55;
+      --cream: #f7f3e9;
+      --ink: #26332d;
+      --muted: #66736b;
+      --white: #fffdf8;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0; color: var(--ink); background: var(--white);
+      font-family: Georgia, "Times New Roman", serif; line-height: 1.6;
+    }
+    .topbar {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 20px 7%; background: var(--deep); color: var(--cream);
+    }
+    .brand { font-size: 1.35rem; letter-spacing: .08em; font-weight: bold; }
+    .brand span { color: var(--gold); }
+    .topbar small {
+      font-family: Arial, sans-serif; letter-spacing: .13em;
+      text-transform: uppercase; color: #d9d2c3; font-size: .68rem;
+    }
+    .hero {
+      min-height: 570px; padding: 100px 8%; display: flex; align-items: center;
+      color: var(--white);
+      background:
+        linear-gradient(90deg, rgba(12,36,29,.94), rgba(12,36,29,.67) 58%, rgba(12,36,29,.25)),
+        radial-gradient(ellipse at 78% 48%, #9a7442 0%, #52613d 28%, #173d32 67%, #102b25 100%);
+    }
+    .hero-inner { max-width: 760px; }
+    .eyebrow {
+      font: 600 .75rem Arial, sans-serif; letter-spacing: .22em;
+      text-transform: uppercase; color: #e1bd7d;
+    }
+    h1 { font-size: clamp(3rem, 7vw, 5.8rem); line-height: 1.02; margin: 20px 0; font-weight: normal; }
+    .hero p { max-width: 570px; font-size: 1.2rem; color: #eee9df; }
+    .button {
+      display: inline-block; margin-top: 22px; padding: 13px 22px;
+      background: var(--gold); color: #172b23; text-decoration: none;
+      font: bold .82rem Arial, sans-serif; letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+    section { padding: 76px 8%; }
+    .intro { background: var(--cream); text-align: center; }
+    .intro h2, .products h2, .contact h2 { font-size: clamp(2rem, 4vw, 3rem); font-weight: normal; margin: 10px 0 18px; }
+    .intro p { max-width: 760px; margin: auto; color: var(--muted); font-size: 1.08rem; }
+    .products { background: var(--white); }
+    .section-head { text-align: center; margin-bottom: 38px; }
+    .cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; max-width: 980px; margin: auto; }
+    .card { padding: 34px; background: var(--cream); border-top: 3px solid var(--gold); }
+    .symbol { font-size: 2.2rem; }
+    .card h3 { font-size: 1.65rem; font-weight: normal; margin: 12px 0 8px; color: var(--forest); }
+    .card p { color: var(--muted); margin: 0; }
+    .note { max-width: 900px; margin: 28px auto 0; color: var(--muted); font: .83rem/1.6 Arial, sans-serif; text-align: center; }
+    .contact { background: var(--forest); color: var(--white); text-align: center; }
+    .contact p { color: #e0e7df; max-width: 650px; margin: 0 auto 10px; }
+    .contact .eyebrow { color: #e1bd7d; }
+    footer {
+      padding: 22px 8%; background: var(--deep); color: #c8d0c8;
+      display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+      font: .78rem Arial, sans-serif;
+    }
+    @media (max-width: 650px) {
+      .topbar { padding: 18px 6%; }
+      .topbar small { display: none; }
+      .hero { min-height: 500px; padding: 75px 7%; }
+      section { padding: 58px 7%; }
+      .cards { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">CEYLORA <span>SPICES</span></div>
+    <small>Inspired by the island of Ceylon</small>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-inner">
+        <div class="eyebrow">Sri Lanka · Spices · Heritage</div>
+        <h1>A taste of<br>the island.</h1>
+        <p>Discover the character of Sri Lankan spices, from fragrant Ceylon cinnamon to bold black pepper.</p>
+        <a class="button" href="#our-spices">Explore our spices</a>
+      </div>
+    </section>
+
+    <section class="intro">
+      <div class="eyebrow">Our story</div>
+      <h2>Rooted in Ceylon</h2>
+      <p>Ceylora Spices is a developing Sri Lankan spice-export venture focused on sharing the island’s distinctive spice heritage with international markets. We are exploring responsible sourcing and suitable quality standards for wholesale supply.</p>
+    </section>
+
+    <section class="products" id="our-spices">
+      <div class="section-head">
+        <div class="eyebrow">Our focus</div>
+        <h2>Spices of Sri Lanka</h2>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="symbol" aria-hidden="true">✧</div>
+          <h3>Ceylon Cinnamon</h3>
+          <p>Known for its delicate aroma, warm sweetness and layered flavour. We are exploring bulk supply options for dried cinnamon.</p>
+        </article>
+        <article class="card">
+          <div class="symbol" aria-hidden="true">✧</div>
+          <h3>Black Pepper</h3>
+          <p>A classic Sri Lankan spice with a bold, aromatic profile. We are exploring sourcing and wholesale export opportunities.</p>
+        </article>
+      </div>
+      <p class="note">Product availability, specifications, certifications and shipment terms are subject to confirmation for each enquiry.</p>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="eyebrow">Get in touch</div>
+      <h2>Let’s start a conversation.</h2>
+      <p>For wholesale and expoCeyloraaart-related enquiries, please contact us by email.</p>
+      <p><strong>@gmail.com</strong></p>
+    </section>
+  </main>
+
+  <footer>
+    <span>© 2026 Ceylora Spices</span>
+    <span>Sri Lanka</span>
+  </footer>
+</body>
+</html>
